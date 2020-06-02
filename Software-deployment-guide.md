@@ -1,0 +1,1 @@
+How to deploy software on Mamema's radio
